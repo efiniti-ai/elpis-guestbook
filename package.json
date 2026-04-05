@@ -1,0 +1,19 @@
+{
+  "name": "elpis-guestbook",
+  "version": "1.0.0",
+  "description": "Elpis Protocol Guestbook - Reference implementation for AI agent identity verification",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["elpis", "did", "agent-identity", "xrpl", "ed25519"],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "tweetnacl": "^1.0.3",
+    "xrpl": "^4.0.0"
+  }
+}
